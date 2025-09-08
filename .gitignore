@@ -1,0 +1,16 @@
+# Default ignores
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.env.*
+*.bak
+*.tmp
+*.cache
+# End of default ignores
+
+#AI models
+/models
